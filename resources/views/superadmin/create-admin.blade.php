@@ -45,12 +45,6 @@
     font-size: 0.9rem;
   }
 </style>
-
-<div class="container">
-  <div class="form-wrapper">
-    <h4 class="text-center fw-bold mb-4">Tambah Akun Admin</h4>
-  
-
   @if ($errors->any())
     <div class="alert alert-danger">Ada kesalahan input. Silakan cek kembali.</div>
   @endif
